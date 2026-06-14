@@ -1,0 +1,47 @@
+export const plans = [
+  {
+    id: "starter",
+    name: "Starter",
+    price: "49€",
+    period: "/mois",
+    description: "L'essentiel pour démarrer avec un outil de notre catalogue.",
+    features: [
+      "Accès à 1 SaaS du catalogue",
+      "Jusqu'à 5 utilisateurs",
+      "Toutes les fonctionnalités du produit",
+      "Support par email",
+    ],
+    cta: "Nous contacter",
+    highlight: false,
+  },
+  {
+    id: "pro",
+    name: "Pro",
+    price: "79€",
+    period: "/mois",
+    description: "Pour les équipes qui grandissent, sans limite d'utilisateurs.",
+    features: [
+      "Accès à 1 SaaS du catalogue",
+      "Utilisateurs illimités",
+      "Toutes les fonctionnalités du produit",
+      "Support prioritaire",
+    ],
+    cta: "Nous contacter",
+    highlight: true,
+  },
+  {
+    id: "multi",
+    name: "Multi-SaaS évolutif",
+    price: "Sur devis",
+    period: "",
+    description: "Accès Pro à plusieurs outils du catalogue, le prix évolue selon le nombre de SaaS choisis.",
+    features: [
+      "Accès Pro à plusieurs SaaS du catalogue",
+      "Utilisateurs illimités sur chaque outil",
+      "Tarif évolutif selon le nombre de SaaS",
+      "Accompagnement dédié",
+    ],
+    cta: "Demander un devis",
+    highlight: false,
+  },
+];
